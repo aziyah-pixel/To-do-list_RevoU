@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>To -Do List</title>
+</head>
+<body>
+    <div class="container">
+        <h1>My Todo List</h1>
+    
+        <div class="todo-form">
+          <input type="text" id="taskInput" placeholder="Enter a task...">
+          <input type="date" id="dateInput">
+          <button id="addBtn">Add</button>
+        </div>
+    
+        <div class="todo-actions">
+          <button id="filterBtn">Filter by Date</button>
+          <button id="deleteAllBtn">Delete All</button>
+        </div>
+    
+        <table class="todo-table">
+          <thead>
+            <tr>
+              <th>Task</th>
+              <th>Due Date</th>
+              <th>Status</th>
+              <th>Actions</th>
+            </tr>
+          </thead>
+          <tbody id="todoList">
+            <tr><td colspan="4" class="empty-msg">No task found</td></tr>
+          </tbody>
+        </table>
+    
+      </div>
+    
+</body>
+</html>
