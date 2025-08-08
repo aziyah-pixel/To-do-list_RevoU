@@ -1,0 +1,99 @@
+
+.filter-btn {
+    @apply bg-slate-600 hover:bg-slate-500 text-slate-300 hover:text-white;
+}
+
+.filter-btn.active {
+    @apply bg-purple-600 text-white shadow-lg;
+}
+
+.todo-item {
+    @apply px-6 py-4 hover:bg-slate-700/30 transition-colors duration-200;
+}
+
+.todo-completed {
+    @apply opacity-75;
+}
+
+.todo-completed .todo-text {
+    @apply line-through text-slate-400;
+}
+
+.todo-overdue {
+    @apply bg-red-900/20 border-l-4 border-red-500;
+}
+
+.status-badge {
+    @apply px-3 py-1 rounded-full text-xs font-medium;
+}
+
+.status-pending {
+    @apply bg-yellow-500/20 text-yellow-400 border border-yellow-500/30;
+}
+
+.status-completed {
+    @apply bg-green-500/20 text-green-400 border border-green-500/30;
+}
+
+.status-overdue {
+    @apply bg-red-500/20 text-red-400 border border-red-500/30;
+}
+
+.action-btn {
+    @apply p-2 rounded-lg transition-all duration-200 hover:scale-105;
+}
+
+.btn-complete {
+    @apply bg-green-600/20 hover:bg-green-600 text-green-400 hover:text-white;
+}
+
+.btn-delete {
+    @apply bg-red-600/20 hover:bg-red-600 text-red-400 hover:text-white;
+}
+
+.btn-edit {
+    @apply bg-blue-600/20 hover:bg-blue-600 text-blue-400 hover:text-white;
+}
+
+.fade-in {
+    animation: fadeIn 0.3s ease-in-out;
+}
+
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(10px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+.slide-out {
+    animation: slideOut 0.3s ease-in-out forwards;
+}
+
+@keyframes slideOut {
+    from { opacity: 1; transform: translateX(0); }
+    to { opacity: 0; transform: translateX(-100%); }
+}
+
+/* Date input styling */
+input[type="date"]::-webkit-calendar-picker-indicator {
+    filter: invert(1);
+    cursor: pointer;
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar {
+    width: 8px;
+}
+
+::-webkit-scrollbar-track {
+    background: rgba(51, 65, 85, 0.3);
+    border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb {
+    background: rgba(139, 92, 246, 0.5);
+    border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+    background: rgba(139, 92, 246, 0.7);
+}
